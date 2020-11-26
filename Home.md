@@ -25,3 +25,6 @@ The use of SSH keys to connect a server lower security risks, and is also more c
 
 The SUDO usage require to have a password for each user, even if the user uses SSH keys.
 
+![SUDO](https://imgs.xkcd.com/comics/sandwich.png)
+
+Source: https://xkcd.com/149/
